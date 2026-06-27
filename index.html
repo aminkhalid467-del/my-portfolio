@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umme Amen | Portfolio</title>
+    <!-- FontAwesome icons ke liye -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Linking CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <a href="#" class="logo">Umme Amen<span>.</span></a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About & Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm Umme Amen</h1>
+            <h3>Computer Science Graduate</h3>
+            <!-- Pyaara aur simple professional introduction -->
+            <p>A passionate and motivated Computer Science graduate with a strong eye for design. I love creating beautiful, user-friendly websites and exploring new digital trends. Ready to bring fresh ideas and creative solutions to the tech world!</p>
+            <div class="btn-box">
+                <!-- View CV Button -->
+                <button class="btn" id="openCvBtn">View CV</button>
+                <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me & Education Section -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <p>Graduated from Superior College, Faisalabad (Affiliated with GCUF) with a 3.48 CGPA. I specialize in crafting clean front-end web layouts and transforming creative concepts into responsive digital experiences.</p>
+        </div>
+
+        <!-- 🎓 Education Table (Clean & Perfect with Years) -->
+        <h2 class="heading" style="margin-top: 5rem;">My <span>Education</span></h2>
+        <div class="education-table-container">
+            <table class="education-table">
+                <thead>
+                    <tr>
+                        <th>Degree / Certificate</th>
+                        <th>Institute / College</th>
+                        <th>Passing Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>BS Computer Science (BSCS)</td>
+                        <td>Superior College, Faisalabad (GCUF Affiliated)</td>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <td>ICS</td>
+                        <td>Shiblee College, Faisalabad</td>
+                        <td>2022</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- My Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="projects-container">
+            
+            <!-- Capstone Project -->
+            <div class="project-card capstone">
+                <h3>🔥 Capstone: Online Voting System</h3>
+                <p>Designed and developed a secure web platform featuring safe user login authentication and interactive voting system logic.</p>
+            </div>
+            
+            <!-- Project 1: Urwa Bakers -->
+            <div class="project-card">
+                <h3>Urwa Bakers Layout</h3>
+                <p>A beautifully optimized and responsive local business front-end layout featuring modular asset mapping.</p>
+                <a href="https://aminkhalid467-del.github.io/urwa-bakers/" target="_blank" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <!-- Project 2: Graduation Showcase -->
+            <div class="project-card">
+                <h3>Graduation Showcase</h3>
+                <p>An interactive digital event portal built to celebrate structural milestones with smooth alignment layouts.</p>
+                <a href="https://aminkhalid467-del.github.io/graduation-project/" target="_blank" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <!-- Project 3: Interactive Gift Platform -->
+            <div class="project-card">
+                <h3>Interactive Gift Platform</h3>
+                <p>A dynamic web interface managing custom creative components, dynamic visual assets, and customized user logic for birthday events.</p>
+                <a href="https://aminkhalid467-del.github.io/birthday-gift/" target="_blank" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <div class="contact-info">
+            <div class="info-item"><i class="fa-solid fa-phone"></i> <span>0320-6404807</span></div>
+            <div class="info-item"><i class="fa-solid fa-envelope"></i> <span>aminkhalid47@gmail.com</span></div>
+            <div class="info-item"><i class="fa-solid fa-location-dot"></i> <span>Faisalabad, Pakistan</span></div>
+        </div>
+    </section>
+
+    <!-- 🌟 FIXED CV MODAL POPUP (Exact file name matched to your file) -->
+    <div id="cvModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 class="modal-title">Umme_Aimen_Final_CV.pdf</h3>
+            <iframe src="Umme_Aimen_Final_CV.pdf"></iframe>
+        </div>
+    </div>
+
+    <!-- Linking JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
